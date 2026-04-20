@@ -149,14 +149,6 @@ Wazuh → n8n (Webhook) → VirusTotal → Decision Engine → Actions
 
 ---
 
-## 📸 Screenshots (Optional)
-_Add screenshots of:_
-- n8n workflow  
-- Wazuh alert sample  
-- Slack notification  
-
----
-
 ## 🏁 Conclusion
 
 This project goes beyond basic SIEM usage by implementing **end-to-end automated threat detection and response**.
